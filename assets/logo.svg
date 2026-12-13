@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">TensorMLT</title>
+  <desc id="desc">A bowl of malatang framed by tensor brackets, with chopsticks lifting noodles.</desc>
+  <defs>
+    <linearGradient id="broth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0562a"/>
+      <stop offset="0.55" stop-color="#d92c14"/>
+      <stop offset="1" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a332e"/>
+      <stop offset="1" stop-color="#211d1a"/>
+    </linearGradient>
+    <clipPath id="broth-clip">
+      <ellipse cx="320" cy="292" rx="198" ry="54"/>
+    </clipPath>
+  </defs>
+
+  <!-- tensor brackets: [ bowl ] -->
+  <g fill="none" stroke="#c2410c" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 150 H62 V478 H92"/>
+    <path d="M548 150 H578 V478 H548"/>
+  </g>
+
+  <!-- steam -->
+  <g fill="none" stroke="#d92c14" stroke-width="13" stroke-linecap="round" opacity="0.75">
+    <path d="M188 196 c-22-26 22-34 0-62 c-18-23 12-32 4-54"/>
+    <path d="M262 188 c-22-26 22-34 0-62 c-18-23 12-32 4-54"/>
+  </g>
+
+  <!-- chopsticks -->
+  <g stroke="#8a4b23" stroke-width="15" stroke-linecap="round">
+    <line x1="452" y1="62" x2="368" y2="272"/>
+    <line x1="505" y1="84" x2="398" y2="278"/>
+  </g>
+
+  <!-- bowl body -->
+  <path d="M112 292 H528 C518 424 438 506 320 506 C202 506 122 424 112 292 Z" fill="url(#bowl)"/>
+  <path d="M132 372 C210 402 430 402 508 372 C496 408 472 440 440 462 C368 486 272 486 200 462 C168 440 144 408 132 372 Z" fill="#b91c1c" opacity="0.9"/>
+  <g fill="#f7c948">
+    <circle cx="212" cy="424" r="7"/>
+    <circle cx="272" cy="438" r="7"/>
+    <circle cx="332" cy="442" r="7"/>
+    <circle cx="392" cy="438" r="7"/>
+    <circle cx="446" cy="420" r="7"/>
+  </g>
+  <rect x="256" y="506" width="128" height="24" rx="10" fill="#26221f"/>
+
+  <!-- broth -->
+  <ellipse cx="320" cy="292" rx="208" ry="60" fill="#fff7ed"/>
+  <ellipse cx="320" cy="292" rx="198" ry="54" fill="url(#broth)"/>
+
+  <g clip-path="url(#broth-clip)">
+    <!-- chili oil -->
+    <g fill="#f59e0b" opacity="0.55">
+      <ellipse cx="205" cy="272" rx="52" ry="13"/>
+      <ellipse cx="420" cy="316" rx="64" ry="14"/>
+      <ellipse cx="330" cy="262" rx="38" ry="9"/>
+    </g>
+
+    <!-- noodles in the broth -->
+    <g fill="none" stroke="#fde68a" stroke-width="9" stroke-linecap="round" opacity="0.95">
+      <path d="M150 306 c28-18 44 14 72-2 c26-15 42 12 70-2"/>
+      <path d="M330 326 c28-16 44 12 72-2 c24-12 38 8 62-2"/>
+    </g>
+
+    <!-- bok choy -->
+    <g>
+      <path d="M424 286 c10-26 44-34 62-16 c14 14 2 38-22 42 c-26 4-48-6-40-26 Z" fill="#22c55e"/>
+      <path d="M434 300 c16-10 32-14 46-12" fill="none" stroke="#bbf7d0" stroke-width="7" stroke-linecap="round"/>
+      <path d="M138 292 c-4-24 22-40 42-28 c16 10 12 34-6 44 c-18 10-34 2-36-16 Z" fill="#16a34a"/>
+      <path d="M148 298 c10-10 22-16 34-18" fill="none" stroke="#bbf7d0" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- lotus root slice -->
+    <g>
+      <circle cx="222" cy="292" r="36" fill="#fff7ed" stroke="#e7c9a9" stroke-width="5"/>
+      <g fill="#d92c14" opacity="0.75">
+        <circle cx="222" cy="292" r="6"/>
+        <circle cx="204" cy="280" r="5"/>
+        <circle cx="240" cy="280" r="5"/>
+        <circle cx="204" cy="304" r="5"/>
+        <circle cx="240" cy="304" r="5"/>
+      </g>
+    </g>
+
+    <!-- meatballs -->
+    <g>
+      <circle cx="318" cy="300" r="27" fill="#9a4a2f"/>
+      <circle cx="308" cy="290" r="8" fill="#c47a52"/>
+      <circle cx="462" cy="300" r="23" fill="#8a3f27"/>
+      <circle cx="454" cy="291" r="7" fill="#bd6f49"/>
+    </g>
+
+    <!-- tofu cubes -->
+    <g fill="#ffedd5" stroke="#e7c9a9" stroke-width="4">
+      <rect x="356" y="258" width="34" height="34" rx="7" transform="rotate(14 373 275)"/>
+      <rect x="158" y="300" width="30" height="30" rx="7" transform="rotate(-12 173 315)"/>
+    </g>
+
+    <!-- dried chilies -->
+    <g fill="#7f1d1d">
+      <ellipse cx="282" cy="262" rx="24" ry="9" transform="rotate(-18 282 262)"/>
+      <ellipse cx="408" cy="336" rx="26" ry="9" transform="rotate(14 408 336)"/>
+      <ellipse cx="188" cy="330" rx="22" ry="8" transform="rotate(10 188 330)"/>
+    </g>
+
+    <!-- Sichuan peppercorns -->
+    <g fill="#451a03">
+      <circle cx="262" cy="322" r="5"/>
+      <circle cx="292" cy="332" r="5"/>
+      <circle cx="428" cy="272" r="5"/>
+      <circle cx="452" cy="330" r="5"/>
+      <circle cx="352" cy="318" r="5"/>
+    </g>
+  </g>
+  <!-- noodles lifted by the chopsticks, in front of the rim -->
+  <g fill="none" stroke="#f7c948" stroke-width="10" stroke-linecap="round">
+    <path d="M372 266 c-14 24 14 32 0 58"/>
+    <path d="M392 270 c-14 24 14 32 0 58"/>
+    <path d="M412 264 c-12 22 12 30 0 54"/>
+  </g>
+</svg>
